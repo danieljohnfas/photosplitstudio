@@ -1,96 +1,96 @@
 {
   "date": "2026-12-16",
-  "timestamp": "2026-12-16T01:23:03.675Z",
+  "timestamp": "2026-12-16T16:07:56.552Z",
   "suites": {
     "pages": [
       {
         "page": "/",
         "url": "http://localhost:8080/",
-        "loadMs": 493,
+        "loadMs": 372,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/app",
         "url": "http://localhost:8080/app",
-        "loadMs": 207,
+        "loadMs": 237,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/convert",
         "url": "http://localhost:8080/convert",
-        "loadMs": 115,
+        "loadMs": 101,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/crop",
         "url": "http://localhost:8080/crop",
-        "loadMs": 56,
+        "loadMs": 59,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/resize",
         "url": "http://localhost:8080/resize",
-        "loadMs": 65,
+        "loadMs": 79,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/passport",
         "url": "http://localhost:8080/passport",
-        "loadMs": 65,
+        "loadMs": 64,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/transcribe",
         "url": "http://localhost:8080/transcribe",
-        "loadMs": 81,
+        "loadMs": 75,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/about",
         "url": "http://localhost:8080/about",
-        "loadMs": 79,
+        "loadMs": 39,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/contact",
         "url": "http://localhost:8080/contact",
-        "loadMs": 249,
+        "loadMs": 186,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/tips",
         "url": "http://localhost:8080/tips",
-        "loadMs": 61,
+        "loadMs": 57,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/privacy-policy",
         "url": "http://localhost:8080/privacy-policy",
-        "loadMs": 78,
+        "loadMs": 52,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/terms",
         "url": "http://localhost:8080/terms",
-        "loadMs": 72,
+        "loadMs": 56,
         "errors": [],
         "status": "pass"
       },
       {
         "page": "/blog/",
         "url": "http://localhost:8080/blog/",
-        "loadMs": 82,
+        "loadMs": 43,
         "errors": [],
         "status": "pass"
       }
